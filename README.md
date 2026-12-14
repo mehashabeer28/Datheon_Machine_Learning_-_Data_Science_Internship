@@ -25,8 +25,4 @@ Three Machine learning projects completed as the part of internship.
   - iris_classification.ipynb — Jupyter Notebook
   - iris (1).csv — Dataset
 
-Project 2
-Details will be added after completion.
 
-Project 3
-Details will be added after completion
